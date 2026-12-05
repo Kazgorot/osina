@@ -209,8 +209,11 @@ details p{padding:0 30px 26px;color:var(--ink-soft);font-weight:500;font-size:.9
 .final-note{margin-top:20px;font-size:.85rem;color:rgba(247,242,232,.55);font-weight:600}
 .final-art{margin-top:56px;opacity:.9}
 
-footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;font-size:.85rem;font-weight:500}
-.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:56px 0;font-size:.88rem;font-weight:500}
+.footer-inner{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.footer-brand{font-weight:800;color:rgba(247,242,232,.85)}
+.footer-others-title{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:rgba(247,242,232,.45);margin-bottom:9px}
+.footer-others-links{display:flex;gap:8px 22px;flex-wrap:wrap}
 .disclaimer{background:#12241c;color:rgba(247,242,232,.55);font-size:.78rem;text-align:center;padding:18px 5%;line-height:1.7}
 
 .modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
@@ -654,8 +657,15 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
 
 <footer>
   <div class="container footer-inner">
-    <span>© AltayEco — травы с Алтая</span>
-    <span>Продавец: AltayEco · Wildberries · Рейтинг 4.8</span>
+    <div class="footer-brand">© AltayEco — травы с Алтая</div>
+    <div class="footer-others">
+      <div class="footer-others-title">Другие наши товары:</div>
+      <div class="footer-others-links">
+        <a href="https://kazgorot.github.io/laptchatka/" target="_blank" rel="noopener">Лапчатка белая</a>
+        <a href="https://kazgorot.github.io/detox/" target="_blank" rel="noopener">Детокс</a>
+      </div>
+    </div>
+    <div><a href="https://www.wildberries.ru/catalog/384458029/detail.aspx?targetUrl=GP" target="_blank" rel="noopener">Наш магазин на Wildberries</a></div>
   </div>
 </footer>
 
