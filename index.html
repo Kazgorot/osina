@@ -250,6 +250,17 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
 .care-info .fact{align-items:flex-start}
 .path-help{position:absolute;top:16px;right:16px;z-index:3;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(232,161,61,.55);background:rgba(232,161,61,.14);color:var(--amber-soft);font-weight:800;font-size:1.2rem;font-family:var(--sans);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .25s,background .25s,border-color .25s;z-index:5}
 .path-help:hover{transform:scale(1.1);background:rgba(232,161,61,.28);border-color:var(--amber)}
+.title-help{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;margin-left:10px;vertical-align:super;border-radius:50%;border:1.5px solid rgba(232,161,61,.55);background:rgba(232,161,61,.14);color:var(--amber-deep);font-weight:800;font-size:.85rem;font-family:var(--sans);cursor:pointer;padding:0;transition:transform .3s,background .3s}
+.title-help:hover{transform:scale(1.12);background:rgba(232,161,61,.28)}
+.watch-badge{position:absolute;left:-18px;bottom:64px;z-index:2;background:var(--white);border-radius:22px;padding:16px 22px;box-shadow:var(--shadow-md);display:flex;align-items:center;gap:14px;border:none;cursor:pointer;animation:floaty 5s ease-in-out infinite;transition:transform .3s}
+.watch-badge:hover{transform:translateY(-4px)}
+.watch-badge svg{width:42px;height:42px;flex:none}
+.watch-badge b{display:block;font-family:var(--serif);font-size:1.2rem;color:var(--green-900);line-height:1.15}
+.watch-badge small{font-size:.76rem;color:var(--ink-soft);font-weight:600}
+.video-wrap{position:relative;max-width:860px;width:100%;border-radius:24px;overflow:hidden;background:#000;box-shadow:0 40px 120px rgba(0,0,0,.45);transform:translateY(20px) scale(.97);transition:transform .35s cubic-bezier(.22,1,.36,1)}
+.modal.open .video-wrap{transform:none}
+.video-wrap video{display:block;width:100%;height:auto}
+@media(max-width:520px){.watch-badge{left:10px;bottom:18px;padding:12px 16px}.watch-badge svg{width:34px;height:34px}.watch-badge b{font-size:1.05rem}}
 .pop-card{max-width:540px;display:block}
 .pop-body{padding:42px 42px 38px}
 .pop-body h3{font-family:var(--serif);font-size:1.55rem;font-weight:900;color:var(--green-900);margin-top:8px}
@@ -357,7 +368,6 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
 </section>
 
 <section class="sec about" id="about">
-  <button class="path-help help-light" type="button" data-open-info="aboutLit" aria-label="Источники">?</button>
   <div class="container about-grid">
     <div class="about-art reveal">
       <div class="art-frame">
@@ -370,10 +380,14 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
         </svg>
         <span><b>С 2019 года</b><small>травы с Алтая</small></span>
       </div>
+      <button class="watch-badge" type="button" data-open-video aria-label="Смотреть видео о традиции">
+        <svg viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0f3d2e"/><path d="M20 16.5v15l12-7.5-12-7.5z" fill="#e8a13d"/></svg>
+        <span><b>Смотреть</b><small>видео о традиции</small></span>
+      </button>
     </div>
     <div class="about-text">
       <p class="kicker reveal">Знакомство</p>
-      <h2 class="sec-title reveal d1">Что такое <em>кора осины</em> и почему её ценят</h2>
+      <h2 class="sec-title reveal d1">Что такое <em>кора осины</em><button class="title-help" type="button" data-open-info="aboutLit" aria-label="Источники">?</button> и почему её ценят</h2>
       <p class="reveal d2">Кора осины — одно из самых уважаемых растений сибирской фитотерапии. Её секрет — в природном составе: гликозиды <strong>салицин и популин</strong>, флавоноиды, дубильные вещества и горечи, которые столетиями использовались для поддержки здоровья.</p>
       <p class="reveal d2">AltayEco собирает кору в экологически чистых предгорьях Алтая и сушит её щадящим способом, сохраняя природный состав <strong>без единой добавки</strong>. Вы получаете растение в его первозданном виде.</p>
       <div class="about-facts">
@@ -395,11 +409,10 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
 </section>
 
 <section class="sec properties" id="props">
-  <button class="path-help help-light" type="button" data-open-info="propsLit" aria-label="Источники">?</button>
   <div class="container">
     <div class="sec-head center">
       <p class="kicker reveal">Свойства и польза</p>
-      <h2 class="sec-title reveal d1">Чем полезна кора осины</h2>
+      <h2 class="sec-title reveal d1">Чем полезна кора осины<button class="title-help" type="button" data-open-info="propsLit" aria-label="Источники">?</button></h2>
       <p class="sec-desc reveal d2">Природный состав, который традиционно используется для поддержки организма. Перед применением необходима консультация со специалистом.</p>
     </div>
     <div class="prop-grid">
@@ -688,6 +701,14 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
   </div>
 </div>
 
+<div class="modal" id="videoModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close-video></div>
+  <div class="video-wrap" role="dialog" aria-modal="true" aria-label="Видео о традиции">
+    <button class="modal-close" type="button" data-close-video aria-label="Закрыть">&#10005;</button>
+    <video id="tradVideo" src="video.mp4" controls playsinline preload="metadata"></video>
+  </div>
+</div>
+
 <div class="modal" id="productModal" aria-hidden="true">
   <div class="modal-backdrop" data-close-modal></div>
   <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -828,7 +849,7 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
   Array.prototype.forEach.call(modal.querySelectorAll("[data-close-modal]"), function(el){
     el.addEventListener("click", closeModal);
   });
-  document.addEventListener("keydown", function(e){ if (e.key === "Escape") { closeModal(); closePop(); closeLit(); } });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") { closeModal(); closePop(); closeLit(); closeVideo(); } });
   document.getElementById("toTop").addEventListener("click", function(){
     window.scrollTo({top:0, behavior:"smooth"});
   });
@@ -841,6 +862,28 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:34px 0;fon
   });
   Array.prototype.forEach.call(techModal.querySelectorAll("[data-close-pop]"), function(el){
     el.addEventListener("click", closePop);
+  });
+
+  var videoModal = document.getElementById("videoModal");
+  var tradVideo = document.getElementById("tradVideo");
+  function openVideo(){
+    videoModal.classList.add("open");
+    videoModal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    var p = tradVideo.play();
+    if (p && p.catch) p.catch(function(){});
+  }
+  function closeVideo(){
+    videoModal.classList.remove("open");
+    videoModal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+    tradVideo.pause();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll("[data-open-video]"), function(btn){
+    btn.addEventListener("click", openVideo);
+  });
+  Array.prototype.forEach.call(videoModal.querySelectorAll("[data-close-video]"), function(el){
+    el.addEventListener("click", closeVideo);
   });
 
   var LIT = {
