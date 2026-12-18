@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подберите свой формат коры осины — AltayEco</title>
+<meta name="description" content="Ответьте на 4 вопроса — подберём удобный формат алтайской коры осины: таблетки или капсулы. Скидки до 71% на Wildberries.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f3d2e'/%3E%3Cpath d='M16 6c4 4 6 7 6 11a6 6 0 0 1-12 0c0-4 2-7 6-11z' fill='%23e8a13d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green-950:#07231a;--green-900:#0b2e22;--green:#0f3d2e;--green-600:#1b5a44;--green-400:#3d8a6c;
+  --amber:#e8a13d;--amber-deep:#c97f1b;--amber-soft:#f3c67e;--cream:#f7f2e8;--cream-2:#efe6d3;
+  --ink:#12241c;--ink-soft:#3f544a;--white:#fffdf8;--radius:26px;
+  --serif:'Playfair Display',Georgia,serif;--sans:'Manrope',system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;min-height:100vh;display:flex;flex-direction:column}
+.wrap{width:min(680px,92%);margin:0 auto;flex:1;display:flex;flex-direction:column}
+header{background:var(--green-900);padding:14px 0}
+.header-inner{width:min(1180px,92%);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream)}
+.logo-mark{height:38px;width:38px;border-radius:50%;background:radial-gradient(circle at 32% 30%,var(--green-600),var(--green-900));display:grid;place-items:center;flex:none}
+.logo-name{font-family:var(--serif);font-weight:700;font-size:1.15rem}
+.logo-sub{font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--amber-soft);display:block;line-height:1.2}
+.quiz-card{background:var(--white);border-radius:var(--radius);box-shadow:0 16px 44px rgba(7,35,26,.14);padding:34px 30px;margin:28px 0}
+.step-label{font-size:.75rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--green-400)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,4.4vw,2.1rem);line-height:1.22;margin:10px 0 6px}
+.sub{color:var(--ink-soft);font-size:.98rem;margin-bottom:22px}
+.progress{height:8px;background:var(--cream-2);border-radius:99px;overflow:hidden;margin-bottom:26px}
+.progress-bar{height:100%;width:25%;background:linear-gradient(90deg,var(--green-400),var(--amber));border-radius:99px;transition:width .45s cubic-bezier(.22,1,.36,1)}
+.opt{display:block;width:100%;text-align:left;background:var(--cream);border:2px solid transparent;border-radius:16px;padding:15px 18px;margin-bottom:11px;font:inherit;font-weight:600;color:var(--ink);cursor:pointer;transition:border-color .2s,background .2s,transform .15s}
+.opt:hover{border-color:var(--green-400);background:var(--white);transform:translateY(-1px)}
+.opt.sel{border-color:var(--amber);background:var(--white)}
+.opt small{display:block;font-weight:500;color:var(--ink-soft);font-size:.82rem}
+.back{background:none;border:none;color:var(--ink-soft);font:inherit;font-size:.88rem;cursor:pointer;margin-top:14px;text-decoration:underline}
+.back:disabled{opacity:.35;cursor:default}
+.center{text-align:center}
+.result{display:none}
+.result h2{font-family:var(--serif);font-size:clamp(1.5rem,4.4vw,2rem);margin:8px 0 10px}
+.result .lead{color:var(--ink-soft);margin-bottom:20px}
+.match{background:var(--cream);border-radius:18px;padding:18px 20px;margin-bottom:20px}
+.match b{font-family:var(--serif);font-size:1.15rem}
+.match p{color:var(--ink-soft);font-size:.92rem;margin-top:4px}
+.price-row{display:flex;align-items:baseline;gap:12px;margin:6px 0 18px}
+.price{font-weight:800;font-size:1.6rem}
+.price-old{text-decoration:line-through;color:var(--ink-soft)}
+.price-save{background:var(--amber);color:var(--green-950);font-weight:800;font-size:.82rem;padding:3px 10px;border-radius:99px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:99px;padding:15px 30px;font-weight:800;font-size:1rem;text-decoration:none;cursor:pointer;border:none}
+.btn-amber{background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:var(--green-950);box-shadow:0 14px 34px rgba(201,127,27,.35)}
+.btn-amber:hover{filter:brightness(1.06)}
+.btn-ghost{background:transparent;border:2px solid var(--green-600);color:var(--green)}
+.note{font-size:.8rem;color:var(--ink-soft);margin-top:16px}
+footer{background:var(--green-950);color:#bcd4c9;font-size:.78rem;padding:18px 0;margin-top:auto}
+footer .wrap{flex-direction:row;flex-wrap:wrap;gap:6px;justify-content:space-between;width:min(1180px,92%)}
+footer a{color:var(--amber-soft)}
+@media (max-width:520px){.quiz-card{padding:24px 18px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="/">
+      <span class="logo-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 4c2.6 2.6 4 4.8 4 7.4a4 4 0 1 1-8 0C8 8.8 9.4 6.6 12 4z" fill="#e8a13d"/></svg>
+      </span>
+      <span><span class="logo-name">AltayEco</span><span class="logo-sub">травы с Алтая</span></span>
+    </a>
+    <span style="color:var(--cream);font-size:.8rem;opacity:.8">5.0 на Wildberries</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="quiz-card" id="quiz">
+    <div id="quizBody">
+      <span class="step-label" id="stepLabel">Шаг 1 из 4</span>
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <h1 id="question">Для кого выбираете кору осины?</h1>
+      <p class="sub" id="qsub">Подберём формат и курс под ваш запрос — 30 секунд.</p>
+      <div id="options"></div>
+      <button class="back" id="backBtn" disabled>← Назад</button>
+    </div>
+
+    <div class="result center" id="result">
+      <span class="step-label">Ваша подборка готова</span>
+      <h2 id="rTitle"></h2>
+      <p class="lead" id="rLead"></p>
+      <div class="match" style="text-align:left" id="rCard">
+        <b id="rProduct"></b>
+        <div class="price-row" id="rPrice"></div>
+        <p id="rDesc"></p>
+      </div>
+      <a class="btn btn-amber" id="rBuy" target="_blank" rel="noopener" data-goal="quiz-to-wb">Открыть на Wildberries
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <div><a class="btn btn-ghost" href="/" style="margin-top:12px">Сначала почитать о коре осины</a></div>
+      <p class="note">Цена и скидка — по данным карточки Wildberries и могут измениться. Травяной продукт на основе коры осины. Не является лекарственным средством. Перед применением проконсультируйтесь со специалистом; при беременности, грудном вскармливании и приёме лекарств — обязательно.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© AltayEco — травы с Алтая</span>
+    <span><a href="/privacy.html">Политика конфиденциальности</a></span>
+  </div>
+</footer>
+
+<script>
+window.__metrikaId = 115194457;
+(function(){
+  var WB = {
+    tablets: {name:"Кора осины в таблетках, 100 г", price:"422 ₽", old:"1 400 ₽", save:"−71%",
+      desc:"100% кора осины без добавок. Прессованные таблетки — не горчат, дозировка за полторы минуты.",
+      url:"https://www.wildberries.ru/catalog/384458029/detail.aspx?targetUrl=GP"},
+    caps: {name:"Кора осины в капсулах, 60 шт", price:"467 ₽", old:"1 640 ₽", save:"−71%",
+      desc:"Та же алтайская кора в капсулах без вкуса и запаха — удобно брать с собой, ровный полный курс.",
+      url:"https://www.wildberries.ru/catalog/334252417/detail.aspx"}
+  };
+
+  var STEPS = [
+    {q:"Для кого выбираете кору осины?", sub:"Подберём формат и курс под ваш запрос — 30 секунд.",
+     opts:[["Для себя","Хочу попробовать травяной продукт с Алтая"],["В подарок","Банке с дикими травами рады"],["Вся семья","Понравится и взрослым, и родителям"]]},
+    {q:"Какой формат приёма вам удобнее?", sub:"",
+     opts:[["Таблетки","Прессованная кора, без оболочки"],["Капсулы","Без вкуса и запаха, легко глотать"],["Не знаю","Подберём сами"]]},
+    {q:"Что для вас важнее всего?", sub:"",
+     opts:[["Чистый состав","Без добавок и примесей"],["Цена","Выгодно за полный курс"],["Удобство","Просто принимать каждый день"],["Доверие к производителю","Собрано и сделано на Алтае"]]},
+    {q:"Сколько банок берёте с запасом?", sub:"На Wildberries действует скидка до 71% — выгоднее брать курсом.",
+     opts:[["Одну","Попробовать"],["Две — курс","Как в рекомендациях по приёму"],["Три и больше","С запасом и на подарок"]]}
+  ];
+
+  var answers=[], idx=0, mode="tablets";
+  var body=document.getElementById("quizBody"), result=document.getElementById("result");
+  var qEl=document.getElementById("question"), subEl=document.getElementById("qsub");
+  var optsEl=document.getElementById("options"), label=document.getElementById("stepLabel");
+  var bar=document.getElementById("progressBar"), back=document.getElementById("backBtn");
+
+  function render(){
+    var s=STEPS[idx];
+    label.textContent="Шаг "+(idx+1)+" из 4";
+    bar.style.width=((idx)/4*100+25)+"%";
+    qEl.textContent=s.q; subEl.textContent=s.sub;
+    optsEl.innerHTML="";
+    s.opts.forEach(function(o,i){
+      var b=document.createElement("button");
+      b.type="button"; b.className="opt";
+      b.innerHTML=o[0]+"<small>"+o[1]+"</small>";
+      b.addEventListener("click",function(){ answers[idx]=i; next(); });
+      optsEl.appendChild(b);
+    });
+    back.disabled=idx===0;
+  }
+  function next(){
+    if(idx<STEPS.length-1){ idx++; render(); }
+    else showResult();
+  }
+  function showResult(){
+    var capsMode = answers[1]===1;
+    if(answers[1]===2){
+      capsMode = answers[2]===2;
+    }
+    mode = capsMode ? "caps" : "tablets";
+    var p=WB[mode];
+    document.getElementById("rTitle").textContent="Вам подойдёт: "+p.name;
+    document.getElementById("rLead").textContent="С учётом ваших ответов — формат, который удобнее принимать именно вам.";
+    document.getElementById("rProduct").textContent=p.name;
+    document.getElementById("rPrice").innerHTML='<span class="price">'+p.price+'</span><span class="price-old">'+p.old+'</span><span class="price-save">'+p.save+'</span>';
+    document.getElementById("rDesc").textContent=p.desc;
+    document.getElementById("rBuy").href=p.url;
+    body.style.display="none";
+    result.style.display="block";
+    if(window.ym){ try{ window.ym(window.__metrikaId||0,'reachGoal','quiz_result_'+mode); }catch(e){} }
+  }
+  back.addEventListener("click",function(){ if(idx>0){ idx--; render(); } });
+  document.addEventListener("click",function(ev){
+    var a = ev.target.closest && ev.target.closest('a[href*="wildberries.ru"]');
+    if (a && window.ym) {
+      try{ window.ym(115194457,'reachGoal','quiz_to_wb'); }catch(e){}
+    }
+  });
+  render();
+})();
+</script>
+
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115194457', 'ym');
+
+    ym(115194457, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115194457" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+</body>
+</html>

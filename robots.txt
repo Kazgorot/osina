@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /privacy.html
+Disallow: /warmup.html
+
+Sitemap: https://kazgorot.github.io/osina/sitemap.xml
