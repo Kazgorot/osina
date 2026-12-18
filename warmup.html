@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Подберите свой формат коры осины — AltayEco</title>
-<meta name="description" content="Ответьте на 4 вопроса — подберём удобный формат алтайской коры осины: таблетки или капсулы. Скидки до 71% на Wildberries.">
+<meta name="description" content="Ответьте на 4 вопроса — подберём удобный формат алтайской коры осины: таблетки или капсулы. Актуальные цены Wildberries.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f3d2e'/%3E%3Cpath d='M16 6c4 4 6 7 6 11a6 6 0 0 1-12 0c0-4 2-7 6-11z' fill='%23e8a13d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,11 +114,9 @@ footer a{color:var(--amber-soft)}
 window.__metrikaId = 115194457;
 (function(){
   var WB = {
-    tablets: {name:"Кора осины в таблетках, 100 г", price:"422 ₽", old:"1 400 ₽", save:"−71%",
-      desc:"100% кора осины без добавок. Прессованные таблетки — не горчат, дозировка за полторы минуты.",
+    tablets: {name:"Кора осины в таблетках, 100 г", price:"422 ₽", desc:"100% кора осины без добавок. Прессованные таблетки — не горчат, дозировка за полторы минуты.",
       url:"https://www.wildberries.ru/catalog/384458029/detail.aspx?targetUrl=GP"},
-    caps: {name:"Кора осины в капсулах, 60 шт", price:"467 ₽", old:"1 640 ₽", save:"−71%",
-      desc:"Та же алтайская кора в капсулах без вкуса и запаха — удобно брать с собой, ровный полный курс.",
+    caps: {name:"Кора осины в капсулах, 60 шт", price:"467 ₽", desc:"Та же алтайская кора в капсулах без вкуса и запаха — удобно брать с собой, ровный полный курс.",
       url:"https://www.wildberries.ru/catalog/334252417/detail.aspx"}
   };
 
@@ -129,7 +127,7 @@ window.__metrikaId = 115194457;
      opts:[["Таблетки","Прессованная кора, без оболочки"],["Капсулы","Без вкуса и запаха, легко глотать"],["Не знаю","Подберём сами"]]},
     {q:"Что для вас важнее всего?", sub:"",
      opts:[["Чистый состав","Без добавок и примесей"],["Цена","Выгодно за полный курс"],["Удобство","Просто принимать каждый день"],["Доверие к производителю","Собрано и сделано на Алтае"]]},
-    {q:"Сколько банок берёте с запасом?", sub:"На Wildberries действует скидка до 71% — выгоднее брать курсом.",
+    {q:"Сколько банок берёте с запасом?", sub:"На Wildberries сейчас выгодная цена — удобнее брать курсом.",
      opts:[["Одну","Попробовать"],["Две — курс","Как в рекомендациях по приёму"],["Три и больше","С запасом и на подарок"]]}
   ];
 
@@ -168,7 +166,7 @@ window.__metrikaId = 115194457;
     document.getElementById("rTitle").textContent="Вам подойдёт: "+p.name;
     document.getElementById("rLead").textContent="С учётом ваших ответов — формат, который удобнее принимать именно вам.";
     document.getElementById("rProduct").textContent=p.name;
-    document.getElementById("rPrice").innerHTML='<span class="price">'+p.price+'</span><span class="price-old">'+p.old+'</span><span class="price-save">'+p.save+'</span>';
+    document.getElementById("rPrice").innerHTML='<span class="price">'+p.price+'</span><span class="price-save">цена Wildberries</span>';
     document.getElementById("rDesc").textContent=p.desc;
     document.getElementById("rBuy").href=p.url;
     body.style.display="none";
