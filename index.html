@@ -243,8 +243,6 @@ nav.top a:hover{opacity:1;color:var(--amber-soft)}
 .prod-visual{padding:0;position:relative;height:290px;overflow:hidden}
 .prod-visual img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.22,1,.36,1)}
 .prod-card:hover .prod-visual img{transform:scale(1.06)}
-.discount-badge{position:absolute;top:26px;left:26px;background:linear-gradient(135deg,var(--amber),var(--amber-deep));color:var(--green-950);font-weight:900;font-size:1.15rem;padding:12px 18px;border-radius:18px;box-shadow:0 12px 30px rgba(232,161,61,.5);transform:rotate(-6deg);animation:badgeFloat 4s ease-in-out infinite}
-@keyframes badgeFloat{0%,100%{transform:rotate(-6deg) translateY(0)}50%{transform:rotate(-6deg) translateY(-8px)}}
 .soon-badge{position:absolute;top:26px;left:26px;background:rgba(27,90,68,.15);color:var(--green-600);border:1.5px dashed var(--green-400);font-weight:800;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;padding:12px 18px;border-radius:18px;transform:rotate(-4deg)}
 .prod-body{padding:34px 44px 44px;flex:1;display:flex;flex-direction:column}
 .prod-tag{font-size:.74rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;opacity:.75}
@@ -256,7 +254,6 @@ nav.top a:hover{opacity:1;color:var(--amber-soft)}
 .prod-card:not(.hero-card) .prod-feats li{color:var(--ink-soft)}
 .price-row{display:flex;align-items:baseline;gap:14px;margin-top:26px;flex-wrap:wrap}
 .price{font-family:var(--serif);font-weight:900;font-size:2.5rem;line-height:1}
-.price-old{text-decoration:line-through;opacity:.55;font-size:1.2rem;font-weight:600}
 .prod-rating{display:flex;align-items:center;gap:8px;margin-top:14px;font-weight:700;font-size:.9rem}
 .prod-rating svg{width:18px;height:18px}
 .prod-actions{display:flex;flex-direction:column;gap:12px;margin-top:26px}.prod-actions .btn{justify-content:center}
@@ -423,15 +420,14 @@ footer{background:var(--green-950);color:rgba(247,242,232,.6);padding:56px 0;fon
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>100% кора осины</span><span>Сбор на Алтае</span><span>Без добавок</span><span>Скидка 69%</span><span>Рейтинг 5.0</span><span>24 месяца хранения</span>
-    <span>100% кора осины</span><span>Сбор на Алтае</span><span>Без добавок</span><span>Скидка 69%</span><span>Рейтинг 5.0</span><span>24 месяца хранения</span>
+    <span>100% кора осины</span><span>Сбор на Алтае</span><span>Без добавок</span><span>Рейтинг 5.0</span><span>24 месяца хранения</span>
+    <span>100% кора осины</span><span>Сбор на Алтае</span><span>Без добавок</span><span>Рейтинг 5.0</span><span>24 месяца хранения</span>
   </div>
 </div>
 
 <section class="stats">
   <div class="container">
     <div class="stats-grid">
-      <div class="stat reveal"><div class="stat-num" data-count="69" data-suffix="%">0%</div><div class="stat-label">Скидка сейчас</div></div>
       <div class="stat reveal d1"><div class="stat-num" data-count="5.0" data-decimals="1">0</div><div class="stat-label">Рейтинг товара</div></div>
       <div class="stat reveal d2"><div class="stat-num" data-count="65" data-suffix="+">0</div><div class="stat-label">Оценок покупателей</div></div>
       <div class="stat reveal d3"><div class="stat-num" data-count="24" data-suffix=" мес">0</div><div class="stat-label">Срок хранения</div></div>
